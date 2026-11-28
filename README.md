@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/smriti-02/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/smriti-02/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/smriti-02/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0367-valid-perfect-square](https://github.com/smriti-02/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/smriti-02/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0704-binary-search](https://github.com/smriti-02/Leetcode/tree/master/0704-binary-search) |
 | [0778-swim-in-rising-water](https://github.com/smriti-02/Leetcode/tree/master/0778-swim-in-rising-water) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/smriti-02/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/smriti-02/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/smriti-02/Leetcode/tree/master/0202-happy-number) |
+| [0367-valid-perfect-square](https://github.com/smriti-02/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/smriti-02/Leetcode/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/smriti-02/Leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Divide and Conquer
