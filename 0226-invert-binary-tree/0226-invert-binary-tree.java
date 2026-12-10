@@ -14,26 +14,6 @@
  * }
  */
 class Solution {
-    // public void help(TreeNode p , TreeNode q){
-    //     if(p == null && q == null){
-    //         return;
-    //     }
-    //     if(p == null && q != null){
-    //         p.val = q.val;
-    //         q = null;
-    //     }
-    //     else if(q == null && p != null){
-    //         q.val = p.val;
-    //         p = null;
-    //     }
-    //     else{
-    //         int temp = p.val;
-    //         p.val = q.val;
-    //         q.val = temp;
-    //     }
-    //     help(p.left , q.right);
-    //     help (p.right , q.left);
-    // }
     public void help(TreeNode root){
         if(root == null){
             return;
