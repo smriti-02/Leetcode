@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/smriti-02/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/smriti-02/Leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/smriti-02/Leetcode/tree/master/0039-combination-sum) |
+| [0049-group-anagrams](https://github.com/smriti-02/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/smriti-02/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/smriti-02/Leetcode/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/smriti-02/Leetcode/tree/master/0057-insert-interval) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/smriti-02/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/smriti-02/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/smriti-02/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/smriti-02/Leetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/smriti-02/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/smriti-02/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/smriti-02/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/smriti-02/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/smriti-02/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/smriti-02/Leetcode/tree/master/0022-generate-parentheses) |
+| [0049-group-anagrams](https://github.com/smriti-02/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/smriti-02/Leetcode/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/smriti-02/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/smriti-02/Leetcode/tree/master/0125-valid-palindrome) |
@@ -283,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/smriti-02/Leetcode/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/smriti-02/Leetcode/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/smriti-02/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/smriti-02/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/smriti-02/Leetcode/tree/master/0347-top-k-frequent-elements) |
